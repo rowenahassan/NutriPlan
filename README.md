@@ -16,13 +16,11 @@ starter/
     ├── css/
     │   └── style.css   # Styles (ready)
     └── js/
-        ├── main.js           # Entry point (implement here)
-        ├── api/
-        │   └── mealdb.js     # API module (implement here)
-        ├── state/
-        │   └── appState.js   # State management (implement here)
-        └── ui/
-            └── components.js  # UI components (implement here)
+        ├── main.js       # App navigation, routing & shared state
+        ├── data.js       # API calls, meals logic & rendering
+        ├── meal.js       # Meal class (OOP representation)
+        ├── products.js   # Product scanner & barcode logic
+        └── foodlog.js    # Food logging & nutrition tracking
 ```
 
 ## 🚀 Getting Started
